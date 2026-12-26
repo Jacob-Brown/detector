@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "description": "Central canonical label registry. Dataset paths and aliases are mapped to canonical display names here and NOWHERE else. Add new obfuscators/versions by extending this file.",
+  "max_versions_per_family_before_merge": 40,
+  "families": [
+    {
+      "key": "luraph",
+      "canonical": "Luraph",
+      "aliases": [
+        "luraph",
+        "lura",
+        "lura.ph",
+        "lph",
+        "luraph-obfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "Commercial virtualising obfuscator (lura.ph)."
+    },
+    {
+      "key": "moonsec",
+      "canonical": "MoonSec",
+      "aliases": [
+        "moonsec",
+        "msec",
+        "moon-sec"
+      ],
+      "version_style": "V-prefix",
+      "notes": "MoonSec V2/V3 register VM obfuscator."
+    },
+    {
+      "key": "ironbrew",
+      "canonical": "IronBrew",
+      "aliases": [
+        "ironbrew",
+        "ironbrew2",
+        "ironbrew3",
+        "iron-brew",
+        "ib2",
+        "ib3"
+      ],
+      "version_style": "v-prefix",
+      "notes": "IronBrew 1/2/3 family. IronBrew3 releases are numbered 0.2xx."
+    },
+    {
+      "key": "prometheus",
+      "canonical": "Prometheus",
+      "aliases": [
+        "prometheus",
+        "prom",
+        "prometheus-obfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "Open-source obfuscator (levno-710/Prometheus). Presets are not versions."
+    },
+    {
+      "key": "luaobfuscator",
+      "canonical": "LuaObfuscator",
+      "aliases": [
+        "luaobfuscator",
+        "lua-obfuscator",
+        "luaobfuscator.com",
+        "luaobfuscatorcom",
+        "lua_obfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "luaobfuscator.com service (Prometheus derived). Presets are not versions."
+    },
+    {
+      "key": "hercules",
+      "canonical": "Hercules",
+      "aliases": [
+        "hercules",
+        "hercules-obfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "Hercules obfuscator. Presets are not versions."
+    },
+    {
+      "key": "moonveil",
+      "canonical": "MoonVeil",
+      "aliases": [
+        "moonveil",
+        "moon-veil"
+      ],
+      "version_style": "v-prefix",
+      "notes": "MoonVeil obfuscator (moonveil.cc)."
+    },
+    {
+      "key": "psu",
+      "canonical": "PSU",
+      "aliases": [
+        "psu",
+        "psu-obfuscator",
+        "psuobfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "PSU obfuscator (psu.dev). Releases are labelled like 4.5A."
+    },
+    {
+      "key": "boronide",
+      "canonical": "Boronide",
+      "aliases": [
+        "boronide"
+      ],
+      "version_style": "v-prefix",
+      "notes": "Boronide obfuscator. Presets are not versions."
+    },
+    {
+      "key": "77fuscator",
+      "canonical": "77fuscator",
+      "aliases": [
+        "77fuscator",
+        "77",
+        "seventyseven"
+      ],
+      "version_style": "v-prefix",
+      "notes": "77fuscator."
+    },
+    {
+      "key": "synapsexen",
+      "canonical": "SynapseXen",
+      "aliases": [
+        "synapsexen",
+        "synapse-xen",
+        "xen",
+        "synapse"
+      ],
+      "version_style": "v-prefix",
+      "notes": "Synapse Xen VM obfuscator."
+    },
+    {
+      "key": "lps",
+      "canonical": "LPS",
+      "aliases": [
+        "lps",
+        "lps-obfuscator"
+      ],
+      "version_style": "v-prefix",
+      "notes": "LPS obfuscator."
+    },
+    {
+      "key": "wynfuscate",
+      "canonical": "wYnFuscate",
+      "aliases": [
+        "wynfuscate",
+        "wyn-fuscate"
+      ],
+      "version_style": "v-prefix",
+      "notes": "wYnFuscate obfuscator."
+    },
+    {
+      "key": "none",
+      "canonical": "None",
+      "aliases": [
+        "none",
+        "clean",
+        "unobfuscated",
+        "plain",
+        "source"
+      ],
+      "version_style": "none",
+      "is_negative": true,
+      "notes": "Regular (non-obfuscated) Luau source. Negative class for the obfuscation gate."
+    }
+  ],
+  "version_token_stopwords": [
+    "default",
+    "maximum",
+    "minimal",
+    "minimum",
+    "medium",
+    "weak",
+    "strong",
+    "minify",
+    "chaoticgood",
+    "chaoticevil",
+    "vm",
+    "wearedevs",
+    "superopsonly",
+    "superops",
+    "unknown",
+    "unknown-version",
+    "roblox",
+    "samples",
+    "sample",
+    "dump",
+    "dumps",
+    "obfuscated",
+    "protected",
+    "raw",
+    "data",
+    "dataset",
+    "corpus",
+    "lua",
+    "luau",
+    "v",
+    "version",
+    "latest",
+    "stable",
+    "beta"
+  ],
+  "version_channel_tokens": [
+    "closedbeta",
+    "openbeta",
+    "beta",
+    "dev",
+    "nightly",
+    "alpha"
+  ],
+  "version_series_aliases": {
+    "ironbrew3": "3",
+    "ironbrew2": "2",
+    "ironbrew1": "1",
+    "ironbrew": "2"
+  }
+}

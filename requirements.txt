@@ -1,0 +1,19 @@
+# Core numeric / ML stack
+numpy>=1.26,<3
+scipy>=1.11
+scikit-learn>=1.4
+lightgbm>=4.0
+
+# ONNX export and CPU inference
+onnx>=1.15
+onnxruntime>=1.17
+skl2onnx>=1.16
+onnxmltools>=1.12
+
+# Dataset loaders (Hugging Face datasets, CSV/JSON/Parquet metadata)
+requests>=2.31
+pandas>=2.0
+pyarrow>=14.0
+
+# Test suite
+pytest>=7.4
