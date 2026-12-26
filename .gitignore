@@ -1,0 +1,62 @@
+# ---------------------------------------------------------------- datasets
+# Sample corpora are large and licensed upstream: never commit them.
+datasets/raw/
+datasets/processed/
+datasets/cache/
+datasets/**/*.sqlite
+datasets/**/*.sqlite-*
+data/
+corpus/
+*.lua
+*.luau
+!tests/fixtures/**/*.lua
+!examples/**/*.lua
+
+# ------------------------------------------------------------------ models
+# Trained artefacts are produced locally by train.py; the release build keeps
+# the exported ONNX bundle, everything else is disposable.
+models/blocks/
+models/*.pkl
+models/*.joblib
+*.onnx.tmp
+
+# ------------------------------------------------------------------ reports
+reports/*.json
+reports/*.md
+reports/figures/
+
+# ------------------------------------------------------------------ caches
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+feature_cache*.sqlite*
+*.npz
+*.npy
+
+# ------------------------------------------------------------ environments
+.venv/
+venv/
+env/
+.python-version
+
+# ------------------------------------------------------------------- logs
+*.log
+logs/
+
+# ------------------------------------------------------------ secrets/env
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# ------------------------------------------------------------------- tools
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
